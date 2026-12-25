@@ -40,7 +40,6 @@ MarkupSafe==2.1.4
 msgpack==1.0.7
 oauthlib==3.2.2
 openai==1.9.0
-orjson==3.9.12
 proto-plus==1.23.0
 protobuf==4.25.2
 pyasn1==0.5.1
